@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Under The Dome – Oliwier Karło</title>
+<meta name="description" content="Under The Dome – work in progress. A Mars-like map for a bachelor's thesis game in Unity 6 URP by Oliwier Karło.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/project.css">
+<style>.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--glow);color:var(--acc);border:1px solid var(--acc);vertical-align:middle}.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.3}}.ph{display:grid;place-items:center;height:100%;min-height:100%;background:repeating-linear-gradient(45deg,var(--bg2) 0 14px,var(--card) 14px 28px);color:var(--mute);font:600 24px var(--head);text-align:center;padding:12px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}.stat b{display:block;font:600 clamp(26px,3vw,34px)/1.1 var(--head);color:var(--acc)}.stat span{font-size:14px;color:var(--mute)}@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}.loop{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:l}.loop li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:15px;color:var(--mute);counter-increment:l}.loop b{display:block;color:var(--ink);font:600 22px/1.1 var(--head);margin-bottom:6px}.loop b::before{content:counter(l) ". ";color:var(--acc)}@media(max-width:860px){.loop{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.loop{grid-template-columns:minmax(0,1fr)}}</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Oliwier <span>Karło</span></a>
+    <nav aria-label="Main">
+      <a href="../index.html#about">About me</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#other">Other</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn primary" href="../cv/Oliwier_Karlo_CV.pdf" download>Download CV</a>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <a class="back" href="../index.html#projects">← All projects</a>
+    <p style="margin:0 0 10px"><span class="badge">Work in progress</span></p>
+    <h1 class="p-title">Under The Dome</h1>
+    <p class="p-sub">Sci-fi colony strategy · Bachelor's thesis project · Unity 6 URP</p>
+
+    <div class="top">
+      <figure class="shot" style="aspect-ratio:16/9"><img src="../assets/img/utd/atmosphere.webp" alt="Dusty Mars landscape with dunes, rock formations and mountains fading into sandy fog"></figure>
+      <aside class="qf" aria-label="Quick facts">
+        <h2>Quick facts</h2>
+        <dl>
+          <dt>Title</dt><dd>Under The Dome</dd>
+          <dt>Genre</dt><dd>Economic strategy, base building</dd>
+          <dt>Camera</dt><dd>Isometric</dd>
+          <dt>Team</dt><dd>4 people</dd>
+          <dt>My role</dt><dd>Environment Artist, Game Designer</dd>
+          <dt>Status</dt><dd>In development (bachelor's thesis)</dd>
+          <dt>Engine</dt><dd>Unity 6 (URP)</dd>
+          <dt>My tools</dt><dd>Blender, Unity, HLSL shaders, C# editor scripts, Python</dd>
+        </dl>
+        <p class="note">No playable build yet. This page is updated as the project moves forward.</p>
+      </aside>
+    </div>
+
+    <div class="intro">
+      <div>
+        <h2>About the game</h2>
+        <p class="lead">You lead a colony on a hostile, Mars-like planet. Grow the base, manage resources, energy and colonists, expand the protective dome and slowly bring life back to the barren land.</p>
+        <p>At the heart of the colony stands the command center, which powers an electromagnetic dome. Inside it you freely place 14 kinds of buildings: drills on resource deposits, a factory with a production queue, solar panels and wind turbines, a greenhouse, a lab, a landing pad and more.</p>
+        <p>Sandstorms, solar eclipses and monster raids test the colony. Monsters drain the dome's energy, break through and go for the command center. Expeditions send colonists beyond the map for rare resources, and the greenhouse gradually turns the dead ground green, the main visual sign of progress.</p>
+      </div>
+      <div>
+        <h2>My contribution</h2>
+        <p>I'm responsible for the <b>game design</b> and the <b>environment</b>:</p>
+        <ul class="lead" style="padding-left:18px;margin:0">
+          <li><b>Game design:</b> the concept document, core gameplay loop, the 14 buildings, resources and crafting, energy and weather, expeditions, raids and terraforming</li>
+          <li><b>The whole map:</b> terrain, mountains, 375 rocks, 16 geoforms and 3 frozen craters, modeled in Blender</li>
+          <li><b>Tiling for streaming:</b> the map split into a 4×4 grid of tiles, as required by the programmer</li>
+          <li><b>Terrain shader:</b> world-space triplanar sand, gravel and rock with no baked textures and no seams</li>
+          <li><b>Atmosphere:</b> dusty skybox, volumetric fog, ground fog that follows the terrain, post-processing</li>
+          <li><b>Pipeline tools:</b> Blender scripts for terrain masks and export, Unity editor tools for one-click setup</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="stats" aria-label="Map statistics">
+      <div class="stat"><b>1.2 × 1.2 km</b><span>map size</span></div>
+      <div class="stat"><b>16 tiles</b><span>4×4 grid, ~307 m each</span></div>
+      <div class="stat"><b>596k</b><span>triangles in total</span></div>
+      <div class="stat"><b>8 × 2K</b><span>textures in use, ~30–35 MB GPU</span></div>
+    </div>
+  </div>
+</main>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2 style="margin-bottom:8px">Breakdown</h2>
+    <p class="lead">Pipeline: Blender (modeling, tiling, masks) → FBX export by script → Unity 6 URP (materials, shaders and atmosphere set up by editor tools).</p>
+    <div class="blocks">
+      <div class="block">
+        <div class="txt">
+          <h3>Terrain and landforms</h3>
+          <p>The playable basin sits in the middle of the map, about 375 × 375 m, surrounded by mountains. Instead of many small stones I used fewer, heavy boulders, plus mesas, buttes, ridges and hoodoos to break up the horizon.</p>
+          <p>The map was later scaled down by half because it felt too big, and the outer mountains were decimated, which cut the terrain from 674k to 236k vertices with no visible change.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/utd/terrain-overview.webp" alt="Terrain overview in Blender" loading="lazy"></div><figcaption>The whole map in Blender: the playable basin in the middle, mountains around it.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>16 tiles without seams</h3>
+          <p>The programmer needed the map split into a 4×4 grid so tiles can be culled and streamed. Every rock and formation is assigned to the tile it stands on.</p>
+          <p>To avoid shading seams, normals were saved before cutting the terrain and terrain masks were computed on the whole map at once, so values match exactly at every tile border.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/utd/tiles-grid.webp" alt="Top view of the map split into a 4 by 4 grid of tiles" loading="lazy"></div><figcaption>The map split into 16 tiles (4×4) in Blender.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>Triplanar terrain shader</h3>
+          <p>Baking the whole terrain into one texture made it blurry at about 1 m per pixel. I replaced it with a world-space triplanar shader: sand on flat ground, gravel in patches and at the foot of slopes, rock on steep faces, with a ragged, noisy transition between them.</p>
+          <p>Global variation comes from masks stored in vertex colors (cavities, height, patches), so the terrain stays sharp up close and costs only a few tiled 2K textures.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/utd/materials.webp" alt="Unity materials MARS_Ice, MARS_Rock and MARS_Terrain" loading="lazy"></div><figcaption>The three map materials in Unity: frozen water, rock and terrain.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>Dusty atmosphere</h3>
+          <p>URP has no built-in volumetric fog, so I combined a free MIT-licensed volumetric fog package with my own pieces: a dusty Mars skybox with the sun glowing through the haze, and a ground fog pass that measures height above the terrain, not above sea level, so it pools naturally in every dip.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/utd/atmosphere.webp" alt="Dusty Mars landscape with dunes, rock formations and mountains fading into sandy fog" loading="lazy"></div><figcaption>In-game view in Unity: volumetric dust, ground fog and the sun glowing through the haze.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>Frozen craters</h3>
+          <p>Craters hold water that should look like dirty white foam or frozen water, not cracked ice. The water surfaces were initially facing down and lit from below, so I flipped them at the source to get correct lighting.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/utd/crater.webp" alt="Crater filled with frozen white water in the dusty Mars basin" loading="lazy"></div><figcaption>A crater with frozen water in the middle of the basin.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 style="margin-bottom:8px">Game design</h2>
+    <p class="lead">The core loop ties the economy, building, exploration, terraforming and defense together. The scope is deliberately small enough to finish as a bachelor's thesis.</p>
+    <ol class="loop">
+      <li><b>Extract</b>Drills mine coal, iron, copper, silicon, oil and ice from deposits.</li>
+      <li><b>Power</b>Solar panels work by day, wind turbines only when it's windy.</li>
+      <li><b>Produce</b>The factory turns raw resources into steel, electronics and plastics in a queue.</li>
+      <li><b>Build</b>New modules and upgrades; buildings are placed freely, without a grid.</li>
+      <li><b>Expand</b>Upgrading the command center grows the dome and opens new ground.</li>
+      <li><b>Explore</b>Expeditions bring back rare resources, but take workers away.</li>
+      <li><b>Terraform</b>The greenhouse spreads plants and turns barren soil green.</li>
+      <li><b>Defend</b>Prepare for monster raids, sandstorms and eclipses.</li>
+    </ol>
+
+    <h2 style="margin:clamp(40px,5vw,64px) 0 8px">Concept art by the team</h2>
+    <p class="lead">Work by my teammates, shown for context: <b>Weronika Górowska</b> (UI, 2D) designed the interface and the alien plants that grow as the colony terraforms the planet, and <b>Jakub Błoński</b> (animation, 3D characters) is sculpting the monsters that raid the colony.</p>
+    <div class="gallery" style="margin-top:20px">
+      <figure><div class="shot" style="aspect-ratio:16/9;background:#fff"><img src="../assets/img/utd/concept-ui.webp" alt="Hand-drawn UI concept: isometric colony with domes, resource bar, alerts, building menu and object details panel" loading="lazy" style="object-fit:contain"></div><figcaption>UI concept by Weronika Górowska.</figcaption></figure>
+      <figure><div class="shot" style="aspect-ratio:16/9;background:#fff"><img src="../assets/img/utd/concept-plants.webp" alt="Hand-drawn concepts of alien plants: glowing vine, magical fern, succulent and a weeping tree" loading="lazy" style="object-fit:contain"></div><figcaption>Plant concepts for terraforming by Weronika Górowska.</figcaption></figure>
+      <figure><div class="shot" style="aspect-ratio:16/9;background:#2a2a2a"><img src="../assets/img/utd/concept-monster.webp" alt="Sculpted monster concept with four clawed legs and a toothy mouth" loading="lazy" style="object-fit:contain"></div><figcaption>Monster concept sculpt by Jakub Błoński.</figcaption></figure>
+    </div>
+
+    <h2 style="margin:clamp(40px,5vw,64px) 0 20px">Team</h2>
+    <ul class="credits">
+      <li class="me">Oliwier Karło<span>Environment, Game Design</span></li>
+      <li>Weronika Górowska<span>UI, 2D</span></li>
+      <li>Jakub Błoński<span>Animation, 3D characters</span></li>
+      <li>Tymoteusz Jaskólski<span>Programming</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <div class="two">
+      <div class="box">
+        <h3>Free and documented assets</h3>
+        <ul>
+          <li>Textures: Poly Haven (CC0): Red Sand, Red Laterite Soil Stones, Rock Face, Snow 02</li>
+          <li>Volumetric fog: URP Volumetric Fog by Cristian Qiu (MIT)</li>
+          <li>Every source and license is listed for the thesis documentation</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Next steps</h3>
+        <ul>
+          <li>14 buildings sharing one 4×4 trim sheet atlas</li>
+          <li>Performance testing on a lower-end PC and LODs for mountain tiles</li>
+          <li>Terraforming visuals: blending barren soil into grass inside the dome</li>
+          <li>Animated sandstorm and dust particles near the ground</li>
+        </ul>
+      </div>
+    </div>
+    <div class="next" style="margin-top:48px">
+      <a class="btn" href="plagueborn.html">← Plagueborn</a>
+      <a class="btn" href="fivem.html">FiveM servers →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's work together</h2>
+      <p class="lead" style="margin-top:14px">Get in touch or grab my CV.</p>
+      <a class="btn primary" href="../cv/Oliwier_Karlo_CV.pdf" download>Download CV</a>
+    </div>
+    <ul class="contact-list">
+      <li><b>E-mail</b><a href="mailto:work.karlooliwier@gmail.com">work.karlooliwier@gmail.com</a></li>
+      <li><b>Discord</b>thrax1440</li>
+      <li><b>ArtStation</b><a href="https://www.artstation.com/thrax1440" target="_blank" rel="noopener">artstation.com/thrax1440</a></li>
+    </ul>
+  </div>
+  <p class="wrap copy">© <span id="year">2026</span> Oliwier Karło · 3D Environment Artist</p>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

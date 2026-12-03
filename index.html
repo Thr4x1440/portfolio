@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oliwier Karło – 3D Environment Artist</title>
+<meta name="description" content="Portfolio of Oliwier Karło – 3D Environment Artist. Modular game environments, props and optimized assets for Unity, Unreal Engine and FiveM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Oliwier <span>Karło</span></a>
+    <nav aria-label="Main">
+      <a href="#about">About me</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#other">Other</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn primary" href="cv/Oliwier_Karlo_CV.pdf" download>Download CV</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<style>
+.hero{position:relative;min-height:min(88vh,760px);display:grid;align-items:end;color:#eeece3;background:#0b0d0b;isolation:isolate;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;z-index:-2}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,10,8,.94) 0%,rgba(8,10,8,.78) 38%,rgba(8,10,8,.15) 75%),linear-gradient(0deg,rgba(8,10,8,.9) 0%,transparent 40%)}
+.hero .wrap{width:100%;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end;padding:clamp(56px,9vw,120px) max(5vw,18px) clamp(40px,6vw,72px)}
+.role{font:600 clamp(42px,6.2vw,92px)/.92 var(--head);text-transform:uppercase;letter-spacing:.005em;margin:0 0 14px}
+.role em{font-style:normal;color:#86e86f}
+.who{font:500 clamp(22px,2.4vw,28px)/1.2 var(--head);margin:0 0 22px;color:#d6d3c8}
+.pitch{font-size:17px;line-height:1.65;color:#d8d6cd;max-width:56ch;margin-bottom:26px}
+.hero .btn{background:rgba(20,26,21,.7);color:#eeece3;border-color:#3a443b}
+.hero .btn.primary{background:#86e86f;color:#0b1a09;border-color:#86e86f}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.card-contact{background:rgba(14,18,15,.82);backdrop-filter:blur(6px);border:1px solid #2f3a30;border-radius:14px;padding:22px 24px;align-self:start;justify-self:end;width:min(100%,340px)}
+.card-contact h2{font-size:22px;margin-bottom:12px;color:#86e86f}
+.card-contact ul{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:10px;font-size:15px}
+.card-contact li span{display:block;font-size:13px;color:#9da59a}
+.card-contact a{color:#eeece3;overflow-wrap:anywhere}
+.hero-cap{position:absolute;right:max(5vw,18px);bottom:14px;font-size:13px;color:#b9bdb4;text-shadow:0 1px 3px #000}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.card-contact{justify-self:start}.hero::before{background:linear-gradient(0deg,rgba(8,10,8,.96) 30%,rgba(8,10,8,.55) 100%)}.hero-cap{display:none}}
+</style>
+<section class="hero" id="top">
+  <img src="assets/img/plagueborn/crystal-hall.webp" alt="Glowing green crystal in a stone dungeon hall from the game Plagueborn" fetchpriority="high">
+  <div class="wrap">
+    <div>
+      <h1 class="role">3D Environment <em>Artist</em></h1>
+      <p class="who">Oliwier Karło · Game Development student</p>
+      <p class="pitch">I build game-ready environments: from level layout and modular kits to optimized low-poly props, clean UVs and PBR textures. Since 2020 I've been creating and optimizing 3D assets for FiveM roleplay servers, and at Collegium Da Vinci I designed and built the entire world of <a href="projects/plagueborn.html">Plagueborn</a>, a dark dungeon crawler made in Unity URP.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See projects</a>
+        <a class="btn" href="cv/Oliwier_Karlo_CV.pdf" download>Download CV</a>
+      </div>
+    </div>
+    <aside class="card-contact" aria-label="Contact">
+      <h2>Get in touch</h2>
+      <ul>
+        <li><span>E-mail</span><a href="mailto:work.karlooliwier@gmail.com">work.karlooliwier@gmail.com</a></li>
+        <li><span>Discord</span>thrax1440</li>
+        <li><span>ArtStation</span><a href="https://www.artstation.com/thrax1440" target="_blank" rel="noopener">artstation.com/thrax1440</a></li>
+        <li><span>Location</span>Grudziądz, Poland</li>
+      </ul>
+      <a class="btn primary" href="cv/Oliwier_Karlo_CV.pdf" download>Download CV / Resume</a>
+    </aside>
+  </div>
+  <p class="hero-cap">Plagueborn – crystal hall (Unity URP)</p>
+</section>
+
+<!-- ABOUT -->
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.skills{display:grid;gap:10px}
+.skill{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.skill b{font-weight:600}
+.skill span{color:var(--mute);font-size:14px;grid-column:1/-1}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:15px}
+.facts div span{display:block;color:var(--mute);font-size:13px}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About me</h2>
+      <p class="lead" style="margin-top:18px">I'm a Game Development student at Collegium Da Vinci in Poznań, focused on 3D environment art: the spaces players walk through and the props that make them feel lived-in.</p>
+      <p>My background is technical. I'm a qualified IT technician and I started out in the GTA&nbsp;V modding scene, where I learned that a beautiful asset is only half the job: it also has to run well on a crowded multiplayer server. That's why I care as much about polycount, UVs and texture budgets as I do about mood and lighting.</p>
+      <p>I enjoy building modular kits that let a team assemble new levels quickly, setting up atmospheric lighting in Unity and Unreal Engine, and digging into how existing games are made. My goal is to grow as an Environment Artist in a game studio and keep shipping playable worlds.</p>
+      <div class="facts">
+        <div><span>Education</span>Game Development, Collegium Da Vinci (2024–present)</div>
+        <div><span>Previously</span>IT Technician, TEB Edukacja Grudziądz (2019–2024)</div>
+        <div><span>Languages</span>Polish (native), English (B2)</div>
+      </div>
+    </div>
+    <div class="skills" aria-label="Skills">
+      <div class="skill"><b>Autodesk 3ds Max</b><span>Low-poly and high-poly modeling, modular kits</span></div>
+      <div class="skill"><b>RizomUV</b><span>UV mapping and UV optimization</span></div>
+      <div class="skill"><b>Substance Painter</b><span>PBR texturing</span></div>
+      <div class="skill"><b>Unity (URP)</b><span>Scene setup, asset integration, lighting</span></div>
+      <div class="skill"><b>Unreal Engine 5</b><span>Scene setup, lighting and rendering</span></div>
+      <div class="skill"><b>GTA V / FiveM tools</b><span>CodeWalker, map porting, asset optimization</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<style>
+.xp{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.xp-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.xp-top{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:22px;align-items:center}
+.logo{aspect-ratio:1;border-radius:12px;display:grid;place-items:center;background:var(--bg2);border:1px solid var(--line);font:600 34px/1 var(--head);color:var(--acc)}
+.xp-top h3{margin-bottom:4px}
+.when{color:var(--mute);font-size:14px;margin:0 0 8px}
+.xp-card details{border-top:1px solid var(--line)}
+.xp-card summary{cursor:pointer;list-style:none;padding:14px 22px;font-weight:600;color:var(--acc);min-height:44px}
+.xp-card summary::-webkit-details-marker{display:none}
+.xp-card summary::after{content:" +"}
+.xp-card details[open] summary::after{content:" –"}
+.xp-body{padding:0 22px 22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.xp-body h4{margin:0 0 6px;font-size:15px}
+.xp-body ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+@media(max-width:760px){.xp-top{grid-template-columns:72px minmax(0,1fr);gap:14px}.logo{font-size:24px}.xp-body{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="experience">
+  <div class="wrap">
+    <div class="sec-head"><h2>Experience</h2><p>Professional work related to game development.</p></div>
+    <div class="xp">
+      <article class="xp-card">
+        <div class="xp-top">
+          <div class="logo" aria-hidden="true">3D</div>
+          <div>
+            <h3>3D Artist – Freelancer</h3>
+            <p class="when">2020 – present · GTA V FiveM roleplay servers and individual clients</p>
+            <p style="margin:0">Creating, adapting and optimizing 3D assets for multiplayer game servers: from porting a whole map out of another game to optimizing high-poly vehicles and adding custom character tattoos.</p>
+          </div>
+        </div>
+        <details>
+          <summary>Read more</summary>
+          <div class="xp-body">
+            <div><h4>Who I worked with</h4><ul><li>Server teams of 77RP (1st edition, 2020) and AtlantisRP (3rd edition, 2024)</li><li>Individual clients and server owners</li></ul></div>
+            <div><h4>What I did</h4><ul><li>Ported a map from GTA IV to GTA V and fixed missing textures and collisions</li><li>Optimized existing 3D assets and vehicle models for multiplayer performance</li><li>Adapted third-party 3D assets for in-game use</li><li>Retextured interiors and created custom tattoos</li></ul></div>
+            <div><h4>What I learned</h4><ul><li>Keeping visual quality while cutting performance cost</li><li>Working inside another game's pipeline and file formats</li><li>Delivering to real clients and real players</li></ul></div>
+          </div>
+          <p style="padding:0 22px 22px;margin:0"><a class="btn" href="projects/fivem.html">See the FiveM project page →</a></p>
+        </details>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<style>
+.proj{display:grid;gap:clamp(20px,3vw,32px)}
+.prow{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;transition:border-color .25s,box-shadow .25s}
+.prow:hover{border-color:var(--acc);box-shadow:0 0 0 4px var(--glow)}
+.prow .pimg{aspect-ratio:16/9;background:#000;overflow:hidden}
+.prow .pimg img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.prow:hover .pimg img{transform:scale(1.03)}
+.ptext{padding:clamp(20px,3vw,36px);display:flex;flex-direction:column;gap:10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);color:var(--mute)}
+.ptext .more{margin-top:auto;font-weight:600;color:var(--acc)}
+.ph{display:grid;place-items:center;height:100%;background:repeating-linear-gradient(45deg,var(--bg2) 0 14px,var(--card) 14px 28px);color:var(--mute);font:600 28px var(--head)}
+.wip{margin-top:clamp(40px,5vw,64px);padding-top:clamp(28px,4vw,40px);border-top:1px dashed var(--line)}
+.wip-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:20px}
+.wip-head h3{font-size:clamp(26px,3vw,34px)}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--glow);color:var(--acc);border:1px solid var(--acc)}
+.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+.wip-head p{margin:0;color:var(--mute);flex-basis:100%}
+@media(max-width:760px){.prow{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <div class="sec-head"><h2>Private &amp; passion projects</h2><p>Each project has its own page with my contribution, tools and a breakdown.</p></div>
+    <div class="proj">
+      <a class="prow" href="projects/fivem.html">
+        <div class="pimg"><img src="assets/img/fivem/cover.webp" alt="FiveM, 77RP and AtlantisRP logos over a GTA V police scene" loading="lazy"></div>
+        <div class="ptext">
+          <h3>FiveM servers: 77RP &amp; AtlantisRP</h3>
+          <ul class="tags"><li>GTA V modding</li><li>3ds Max</li><li>CodeWalker</li><li>2020 &amp; 2024</li></ul>
+          <p style="margin:0">Environment and asset work for two roleplay servers: porting a map from GTA IV to GTA V and fixing its textures and collisions, then optimizing vehicle models, retexturing interiors and adding custom tattoos.</p>
+          <span class="more">Read more →</span>
+        </div>
+      </a>
+      <a class="prow" href="projects/plagueborn.html">
+        <div class="pimg"><img src="assets/img/plagueborn/cover.webp" alt="Plagueborn logo over the torch-lit armory" loading="lazy"></div>
+        <div class="ptext">
+          <h3>Plagueborn</h3>
+          <ul class="tags"><li>Dark dungeon crawler</li><li>Unity URP</li><li>Team of 3</li><li>2 semesters</li></ul>
+          <p style="margin:0">A student game about an exiled knight descending into a plague-ridden dungeon. I was the 3D artist and game designer: I built the whole modular map, props, enemy weapons, a boss character and the lighting, and designed the story, level layouts and boss placement.</p>
+          <span class="more">Read more →</span>
+        </div>
+      </a>
+    </div>
+    <div class="wip">
+      <div class="wip-head">
+        <h3>Work in progress</h3><span class="badge">In development</span>
+        <p>Projects I'm building right now. Pages are updated as the work moves forward.</p>
+      </div>
+      <div class="proj">
+      <a class="prow" href="projects/under-the-dome.html">
+        <div class="pimg"><img src="assets/img/utd/cover.webp" alt="Under The Dome logo over a dusty Mars landscape" loading="lazy"></div>
+        <div class="ptext">
+          <h3>Under The Dome</h3>
+          <ul class="tags"><li>Colony strategy</li><li>Unity 6 URP</li><li>Team of 4</li><li>Bachelor's thesis</li></ul>
+          <p style="margin:0">A sci-fi colony strategy game for our bachelor's thesis, made by a team of four. I'm the game designer and environment artist: I designed the game's systems and I'm building the whole Mars-like map, with custom terrain shaders and a dusty, foggy atmosphere tuned for low-end PCs.</p>
+          <span class="more">Read more →</span>
+        </div>
+      </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OTHER -->
+<style>
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.tile h3{font-size:24px}
+.tile p{margin:0;color:var(--mute);font-size:15px}
+.tile.wide{grid-column:span 2;padding:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.tile.wide .shot{border:0;border-radius:0}
+.tile.wide>div:last-child{padding:22px;display:flex;flex-direction:column;gap:8px;justify-content:center}
+@media(max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.tiles{grid-template-columns:minmax(0,1fr)}.tile.wide{grid-column:auto;grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="other">
+  <div class="wrap">
+    <div class="sec-head"><h2>Other</h2><p>Hobbies, single works and what keeps me learning.</p></div>
+    <div class="tiles">
+      <div class="tile wide">
+        <figure class="shot"><img src="assets/img/plagueborn/weapons.webp" alt="Stylized rune sword and staff with a green crystal" loading="lazy"></figure>
+        <div><h3>Single works: weapon props</h3><p>A stylized rune sword and an alchemist's staff modeled in 3ds Max and textured in Substance Painter for Plagueborn's enemies.</p></div>
+      </div>
+      <div class="tile"><h3>Mods &amp; servers</h3><p>Since 2020 I've been working on GTA V FiveM roleplay servers: maps, vehicles, interiors and custom character content.</p><a href="projects/fivem.html" style="margin-top:auto;font-weight:600;color:var(--acc)">FiveM project →</a></div>
+      <div class="tile"><h3>Game modding</h3><p>Modifying existing games to understand their technical and design side, and sharing knowledge with modding communities.</p></div>
+      <div class="tile"><h3>Industry events</h3><p>Attending gaming conventions, industry showcases and conferences featuring upcoming games, releases and updates.</p></div>
+      <div class="tile"><h3>Continuous learning</h3><p>Building my game development skills through online courses and independent practice outside of university.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / FOOTER -->
+<footer class="band foot" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's work together</h2>
+      <p class="lead" style="margin-top:14px">Looking for an environment or prop artist for your project, internship or team? Get in touch or grab my CV.</p>
+      <a class="btn primary" href="cv/Oliwier_Karlo_CV.pdf" download>Download CV</a>
+    </div>
+    <ul class="contact-list">
+      <li><b>E-mail</b><a href="mailto:work.karlooliwier@gmail.com">work.karlooliwier@gmail.com</a></li>
+      <li><b>Discord</b>thrax1440</li>
+      <li><b>ArtStation</b><a href="https://www.artstation.com/thrax1440" target="_blank" rel="noopener">artstation.com/thrax1440</a></li>
+      <li><b>Location</b>Grudziądz, Poland</li>
+    </ul>
+  </div>
+  <p class="wrap copy">© <span id="year">2026</span> Oliwier Karło · 3D Environment Artist</p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+/*
+VOICE: quiet, confident, a 3D environment artist's showreel — atmosphere first, facts close at hand.
+IDEA: an environment breakdown sheet — every project reads like a level: shot, quick facts, then the kit behind it.
+PICTURE: full-bleed in-engine screenshots (Plagueborn crystal hall in the hero), cropped edge to edge.
+COLOUR and TYPE: dungeon stone dark, bone-white ink, one alchemical green accent; Barlow Condensed + Inter.
+LAYOUT: wide bands, 1240px content, image/text pairs, quick-facts panels, stacks to one column under 760px.
+*/
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#eef0ea,#0d100e);
+  --bg2:light-dark(#e2e6dd,#151a16);
+  --card:light-dark(#ffffff,#1b211c);
+  --line:light-dark(#cdd3c7,#2b332c);
+  --ink:light-dark(#141814,#e9e7de);
+  --mute:light-dark(#4f5a4f,#a3a99f);
+  --acc:light-dark(#2d8a2a,#86e86f);
+  --acc-ink:light-dark(#ffffff,#0b1a09);
+  --glow:light-dark(rgba(45,138,42,.18),rgba(134,232,111,.22));
+  --head:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --max:1240px;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.4vw,50px)}
+h3{font-size:clamp(24px,2.4vw,30px)}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:var(--max);margin:0 auto}
+.band{padding:clamp(48px,7vw,104px) max(5vw,18px)}
+.band.alt{background:var(--bg2)}
+.lead{font-size:17px;color:var(--mute)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:clamp(24px,3vw,40px)}
+.sec-head p{margin:0;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;padding:10px max(5vw,18px)}
+.brand{font:600 22px/1 var(--head);text-decoration:none;margin-right:auto;letter-spacing:.01em}
+.brand span{color:var(--acc)}
+.nav nav{display:flex;flex-wrap:wrap;gap:2px}
+.nav nav a{text-decoration:none;color:var(--mute);padding:10px 10px;border-radius:8px;font-size:15px}
+.nav nav a:hover{color:var(--ink);background:var(--bg2)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;transition:border-color .2s,transform .2s}
+.btn:hover{border-color:var(--acc);transform:translateY(-1px)}
+.btn.primary{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.btn svg{width:18px;height:18px;flex:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+
+/* shots */
+.shot{border-radius:12px;overflow:hidden;background:#000;border:1px solid var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform .5s}
+.shot:hover img{transform:scale(1.02)}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+
+/* footer */
+.foot{border-top:1px solid var(--line);background:var(--bg2)}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.contact-list li{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.contact-list b{font-weight:500;color:var(--mute);min-width:90px;font-size:14px}
+.contact-list a{overflow-wrap:anywhere}
+.foot .copy{display:block;font-size:13px;color:var(--mute);margin-top:28px}
+@media(max-width:760px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* lightbox */
+.lb{border:0;padding:0;background:transparent;max-width:94vw;max-height:92vh}
+.lb::backdrop{background:rgba(5,7,5,.88)}
+.lb img{max-width:94vw;max-height:86vh;border-radius:10px;margin:auto}
+.lb p{color:#e9e7de;text-align:center;font-size:14px;margin:10px auto 0}
+.lb button{position:fixed;top:14px;right:14px;min-width:44px;min-height:44px;border-radius:50%;border:1px solid #555;background:#111;color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:600px){.nav nav{display:none}.nav .btn{min-height:40px;padding:8px 14px;font-size:14px}}

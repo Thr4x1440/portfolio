@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plagueborn – Oliwier Karło</title>
+<meta name="description" content="Plagueborn – a dark dungeon crawler made in Unity URP. Oliwier Karło: 3D Artist and Game Designer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/project.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Oliwier <span>Karło</span></a>
+    <nav aria-label="Main">
+      <a href="../index.html#about">About me</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#other">Other</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn primary" href="../cv/Oliwier_Karlo_CV.pdf" download>Download CV</a>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <a class="back" href="../index.html#projects">← All projects</a>
+    <h1 class="p-title">Plagueborn</h1>
+    <p class="p-sub">A dark, atmospheric dungeon crawler · Student project, Collegium Da Vinci</p>
+
+    <div class="top">
+      <figure class="shot"><img src="../assets/img/plagueborn/cauldron.webp" alt="Alchemist's room with a glowing green cauldron and a plague-ridden corpse"></figure>
+      <aside class="qf" aria-label="Quick facts">
+        <h2>Quick facts</h2>
+        <dl>
+          <dt>Title</dt><dd>Plagueborn</dd>
+          <dt>Genre</dt><dd>Dark dungeon crawler</dd>
+          <dt>Team</dt><dd>3 people</dd>
+          <dt>My role</dt><dd>3D Artist, Game Designer</dd>
+          <dt>Production</dt><dd>2 semesters</dd>
+          <dt>Engine</dt><dd>Unity (URP)</dd>
+          <dt>My tools</dt><dd>3ds Max, RizomUV, Substance Painter, Unity</dd>
+          <dt>Playtime</dt><dd>About 1 hour, 3 bosses</dd>
+        </dl>
+        <a class="btn primary" href="https://alandzi.itch.io/plagueborn" target="_blank" rel="noopener">Play on itch.io</a>
+      </aside>
+    </div>
+
+    <div class="intro">
+      <div>
+        <h2>About the game</h2>
+        <p class="lead">You are an exiled knight, banished to the very depths your order once swore to protect. Below the surface, a twisted affliction born of alchemical hubris has consumed everything in its path.</p>
+        <p>There are no guides in the dark. The history of the fallen order isn't told, it's discovered: through environmental storytelling, scattered relics and the echoes of a shattered sanctuary. Explore abandoned dungeons, find new weapons and defeat three bosses.</p>
+      </div>
+      <div>
+        <h2>My contribution</h2>
+        <p>I was responsible for the whole game design and the entire 3D world:</p>
+        <ul class="lead" style="padding-left:18px;margin:0">
+          <li><b>Game design:</b> story, level layouts, boss placement and environmental storytelling</li>
+          <li><b>Environment:</b> the complete modular dungeon map</li>
+          <li><b>Props</b> and <b>enemy weapons</b></li>
+          <li><b>Boss character:</b> Armand Krell</li>
+          <li><b>Lighting</b> of every level in Unity URP</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2 style="margin-bottom:8px">Breakdown</h2>
+    <p class="lead">Pipeline: modeling in 3ds Max → UVs in RizomUV → texturing in Substance Painter → assembly and lighting in Unity URP.</p>
+    <div class="blocks">
+      <div class="block">
+        <div class="txt">
+          <h3>A fully modular dungeon kit</h3>
+          <p>The whole map is built from a small set of reusable pieces: wall segments with arches, windows and torch mounts, pillars, doors, wooden bridges, railings and crates. Every piece snaps to the same grid.</p>
+          <p>Thanks to that, a new level can be built just by moving walls around, which made iterating on the layout fast for the whole team.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/plagueborn/modular-kit.webp" alt="Modular dungeon kit: walls, arch, door, pillar, bridges and crates" loading="lazy"></div><figcaption>Modular kit modeled in 3ds Max and textured in Substance Painter.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>Level layout and game design</h3>
+          <p>I designed the story and laid out the levels so the space tells it: barracks, a library, an alchemist's lab, an armory and the halls where the three bosses wait. Relics and props are placed to let the player piece together what happened to the order.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/plagueborn/layout.webp" alt="Top-down view of the complete dungeon layout with all rooms" loading="lazy"></div><figcaption>Full dungeon layout assembled from the modular kit.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>Props and set dressing</h3>
+          <p>Shields, banners, weapon racks, chests, shelves, beds and barrels give every room a purpose. The pieces share one stylized low-poly look so the world reads as consistent.</p>
+        </div>
+        <figure><div class="pair">
+          <div class="shot"><img src="../assets/img/plagueborn/modules-closeup.webp" alt="Close-up of modular rooms with shields, banners and a rug" loading="lazy"></div>
+          <div class="shot"><img src="../assets/img/plagueborn/diorama.webp" alt="Diorama of a room with green toxic water and wooden walkways" loading="lazy"></div>
+        </div><figcaption>Set dressing close-up and a diorama of the toxic sewer room.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>Prop library</h3>
+          <p>Alongside the walls I built a full library of props to dress every room: bookshelves, tables, chairs, beds and stocks, barrels and crates in intact and broken variants, chests with matching keys, cauldrons, potions, books, candles, plates, banners, weapons and shields.</p>
+          <p>All of them share one low-poly style and palette, so they can be mixed freely in any room of the dungeon.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/plagueborn/props.webp" alt="Library of low-poly dungeon props: furniture, barrels, crates, chests, potions, books and weapons" loading="lazy"></div><figcaption>Prop library modeled in 3ds Max.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>Enemy weapons</h3>
+          <p>I modeled the enemies' weapons, including a rune sword and an alchemist's staff, unwrapped them in RizomUV and textured them in Substance Painter with edge wear and glowing runes.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/plagueborn/sword-substance.webp" alt="Rune sword being textured in Substance Painter" loading="lazy"></div><figcaption>Texturing the rune sword in Substance Painter.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>Boss character: Armand Krell</h3>
+          <p>Besides the environment, I also created one of the game's characters: the boss Armand Krell, a corrupted alchemist in a hooded robe with spiked pauldrons, a jeweled crown and glowing green eyes that tie him to the plague.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/plagueborn/boss-armand-krell.webp" alt="Boss Armand Krell: hooded alchemist with a crown, spiked pauldrons and glowing green eyes" loading="lazy"></div><figcaption>Boss Armand Krell.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>Lighting and atmosphere</h3>
+          <p>Lighting carries the mood: warm torchlight where the order still holds on, sickly green alchemical glow where the plague has taken over. I set it up in Unity URP to guide the player through the dark.</p>
+        </div>
+        <figure><div class="pair">
+          <div class="shot"><img src="../assets/img/plagueborn/bridge.webp" alt="Dark walkway lit by green alchemical torches" loading="lazy"></div>
+          <div class="shot"><img src="../assets/img/plagueborn/armory.webp" alt="Armory lit by warm torches" loading="lazy"></div>
+        </div><figcaption>Green plague light versus warm torchlight.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="two">
+      <div class="box">
+        <h3>What I'm proud of</h3>
+        <ul>
+          <li>The visual style and atmosphere of the whole game</li>
+          <li>How usable the models are: the map is fully modular and new levels can be set up just by moving walls</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>What I learned</h3>
+        <ul>
+          <li>Planning a modular kit on a shared grid before modeling</li>
+          <li>Running a full asset pipeline from 3ds Max through RizomUV and Substance Painter to Unity URP</li>
+          <li>Using lighting and props to tell a story without text</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 style="margin:clamp(40px,5vw,64px) 0 20px">Gallery</h2>
+    <div class="gallery">
+      <figure class="shot"><img src="../assets/img/plagueborn/crystal-hall.webp" alt="Crystal hall" loading="lazy"></figure>
+      <figure class="shot"><img src="../assets/img/plagueborn/cauldron.webp" alt="Alchemist's lab" loading="lazy"></figure>
+      <figure class="shot"><img src="../assets/img/plagueborn/bridge.webp" alt="Toxic walkway" loading="lazy"></figure>
+      <figure class="shot"><img src="../assets/img/plagueborn/armory.webp" alt="Armory" loading="lazy"></figure>
+      <figure class="shot"><img src="../assets/img/plagueborn/weapons.webp" alt="Rune sword and staff" loading="lazy"></figure>
+      <figure class="shot"><img src="../assets/img/plagueborn/diorama.webp" alt="Sewer diorama" loading="lazy"></figure>
+      <figure class="shot"><img src="../assets/img/plagueborn/props.webp" alt="Prop library" loading="lazy"></figure>
+      <figure class="shot"><img src="../assets/img/plagueborn/modular-kit.webp" alt="Modular kit" loading="lazy"></figure>
+      <figure class="shot"><img src="../assets/img/plagueborn/boss-armand-krell.webp" alt="Boss Armand Krell" loading="lazy"></figure>
+    </div>
+
+    <h2 style="margin:clamp(40px,5vw,64px) 0 20px">Team</h2>
+    <ul class="credits">
+      <li class="me">Oliwier Karło<span>3D Artist, Game Designer</span></li>
+      <li>Alan Gabryelczyk<span>Programmer</span></li>
+      <li>Weronika Górowska<span>2D Artist, characters, animation</span></li>
+    </ul>
+
+    <div class="next" style="margin-top:48px">
+      <a class="btn" href="fivem.html">← FiveM servers</a>
+      <a class="btn" href="under-the-dome.html">Next: Under The Dome →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's work together</h2>
+      <p class="lead" style="margin-top:14px">Get in touch or grab my CV.</p>
+      <a class="btn primary" href="../cv/Oliwier_Karlo_CV.pdf" download>Download CV</a>
+    </div>
+    <ul class="contact-list">
+      <li><b>E-mail</b><a href="mailto:work.karlooliwier@gmail.com">work.karlooliwier@gmail.com</a></li>
+      <li><b>Discord</b>thrax1440</li>
+      <li><b>ArtStation</b><a href="https://www.artstation.com/thrax1440" target="_blank" rel="noopener">artstation.com/thrax1440</a></li>
+    </ul>
+  </div>
+  <p class="wrap copy">© <span id="year">2026</span> Oliwier Karło · 3D Environment Artist</p>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
