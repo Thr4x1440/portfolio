@@ -47,7 +47,7 @@
           <dt>My role</dt><dd>Environment Artist, Game Designer</dd>
           <dt>Status</dt><dd>In development (bachelor's thesis)</dd>
           <dt>Engine</dt><dd>Unity 6 (URP)</dd>
-          <dt>My tools</dt><dd>Blender, Unity, HLSL shaders, C# editor scripts, Python</dd>
+          <dt>My tools</dt><dd>Blender, 3ds Max, Unity, HLSL shaders, C# editor scripts, Python</dd>
         </dl>
         <p class="note">No playable build yet. This page is updated as the project moves forward.</p>
       </aside>
@@ -69,6 +69,7 @@
           <li><b>Tiling for streaming:</b> the map split into a 4×4 grid of tiles, as required by the programmer</li>
           <li><b>Terrain shader:</b> world-space triplanar sand, gravel and rock with no baked textures and no seams</li>
           <li><b>Atmosphere:</b> dusty skybox, volumetric fog, ground fog that follows the terrain, post-processing</li>
+          <li><b>Modular buildings:</b> a sci-fi building kit in 3ds Max, textured with one shared trim sheet</li>
           <li><b>Pipeline tools:</b> Blender scripts for terrain masks and export, Unity editor tools for one-click setup</li>
         </ul>
       </div>
@@ -86,7 +87,7 @@
 <section class="band alt">
   <div class="wrap">
     <h2 style="margin-bottom:8px">Breakdown</h2>
-    <p class="lead">Pipeline: Blender (modeling, tiling, masks) → FBX export by script → Unity 6 URP (materials, shaders and atmosphere set up by editor tools).</p>
+    <p class="lead">Pipeline: Blender for the terrain (modeling, tiling, masks), 3ds Max for the buildings, FBX into Unity 6 URP (materials, shaders and atmosphere set up by editor tools).</p>
     <div class="blocks">
       <div class="block">
         <div class="txt">
@@ -125,6 +126,22 @@
           <p>Craters hold water that should look like dirty white foam or frozen water, not cracked ice. The water surfaces were initially facing down and lit from below, so I flipped them at the source to get correct lighting.</p>
         </div>
         <figure><div class="shot"><img src="../assets/img/utd/crater.webp" alt="Crater filled with frozen white water in the dusty Mars basin" loading="lazy"></div><figcaption>A crater with frozen water in the middle of the basin.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>Modular buildings</h3>
+          <p>The colony is built from modular sci-fi buildings that I model in 3ds Max. Each building is assembled from a reusable kit: round platform deck, support pillars, railings, stairs, doors and supply boxes, so new buildings and upgrade levels can be put together from the same parts.</p>
+          <p>The first one is the command center (level 1), the heart of the colony that powers the dome.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/utd/building-centrum.webp" alt="Modular sci-fi command center on a raised platform with stairs and railings" loading="lazy"></div><figcaption>Command center, level 1, built from the modular kit.</figcaption></figure>
+      </div>
+      <div class="block">
+        <div class="txt">
+          <h3>Texturing with a trim sheet</h3>
+          <p>All buildings share one trim sheet: tileable strips of wall panels, trims, vents, windows, floor grating, orange accents and hazard stripes, plus a few unique details (roof hatch, double door, screens) and flat color swatches.</p>
+          <p>Instead of unique textures per model, UVs are laid onto the matching strips. One material covers the whole set, which keeps the look consistent and draw calls low on weaker PCs.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/utd/trimsheet-kit.webp" alt="Trim sheet texture and the 3ds Max layer list of kit parts and the command center" loading="lazy"></div><figcaption>The shared trim sheet and the kit parts in 3ds Max.</figcaption></figure>
       </div>
     </div>
   </div>
@@ -177,7 +194,7 @@
       <div class="box">
         <h3>Next steps</h3>
         <ul>
-          <li>14 buildings sharing one 4×4 trim sheet atlas</li>
+          <li>The rest of the 14 buildings and their upgrade levels, built from the kit and the trim sheet</li>
           <li>Performance testing on a lower-end PC and LODs for mountain tiles</li>
           <li>Terraforming visuals: blending barren soil into grass inside the dome</li>
           <li>Animated sandstorm and dust particles near the ground</li>
