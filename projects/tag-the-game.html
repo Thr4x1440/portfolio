@@ -50,19 +50,25 @@
       </aside>
     </div>
 
-    <div class="intro">
-      <div>
-        <h2>About the game</h2>
-        <p class="lead">A fast, chaotic online multiplayer party game. Players meet in a lobby, pick one of ten characters and jump into an arena set at a roadside gas station.</p>
-        <p>One player holds a bomb with a burning fuse and has to tag someone to pass it on. Whoever is holding the bomb when it explodes loses. In the lobby players set the match: first to 2, 3 or 5 points, a 20, 30 or 40 second fuse, and modifiers and pickups on or off. The game has an announcer, upbeat music, character dances and results screens for the winner and the loser.</p>
+    <div class="blocks" style="margin-top:clamp(28px,4vw,48px)">
+      <div class="block">
+        <div class="txt">
+          <h2>About the game</h2>
+          <p class="lead">A fast, chaotic online multiplayer party game. Players meet in a lobby, pick one of ten characters and jump into an arena set at a roadside gas station.</p>
+          <p>One player holds a bomb with a burning fuse and has to tag someone to pass it on. Whoever is holding the bomb when it explodes loses. In the lobby players set the match: first to 2, 3 or 5 points, a 20, 30 or 40 second fuse, and modifiers and pickups on or off. The game has an announcer, upbeat music, character dances and results screens for the winner and the loser.</p>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/tag/menu.webp" alt="Main menu of Tag The Game" loading="lazy"></div><figcaption>Main menu.</figcaption></figure>
       </div>
-      <div>
-        <h2>My contribution</h2>
-        <p>The game was built from free third-party assets. My part was putting them together into a playable game:</p>
-        <ul class="lead" style="padding-left:18px;margin:0">
-          <li><b>Level assembly:</b> building the arena from ready-made elements and adapting an existing gas station map to the needs of our game</li>
-          <li><b>Character setup:</b> connecting animations and character controllers to the player models</li>
-        </ul>
+      <div class="block">
+        <div class="txt">
+          <h2>My contribution</h2>
+          <p>The game was built from free third-party assets. My part was putting them together into a playable game:</p>
+          <ul>
+            <li><b>Level assembly:</b> building the arena from ready-made elements and adapting an existing gas station map to the needs of our game</li>
+            <li><b>Character setup:</b> connecting animations and character controllers to the ten player characters</li>
+          </ul>
+        </div>
+        <figure><div class="shot"><img src="../assets/img/tag/lobby.webp" alt="Lobby with character selection and match settings" loading="lazy"></div><figcaption>Lobby: character select and match settings.</figcaption></figure>
       </div>
     </div>
   </div>
@@ -73,21 +79,32 @@
     <h2 style="margin-bottom:8px">What I changed in the assets</h2>
     <p class="lead">The packs were a starting point. These are the changes I made so they work as one game.</p>
     <style>
-    .chg{width:100%;border-collapse:collapse;margin-top:24px;font-size:16px}
-    .chg th,.chg td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-    .chg th{color:var(--mute);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
-    .chg td:first-child{font:600 20px/1.2 var(--head);color:var(--ink);width:24%}
-    .chg td:nth-child(2){color:var(--mute);width:28%}
-    .chg ul{margin:0;padding-left:18px}.chg li{margin-bottom:6px}
-    @media(max-width:760px){.chg thead{display:none}.chg tr,.chg td{display:block;width:auto!important}.chg td{border:0;padding:6px 0}.chg tr{border-bottom:1px solid var(--line);padding:12px 0}}
+    .block .txt h2{margin-bottom:14px}
+    .chg-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(16px,2.4vw,28px);margin-top:clamp(24px,3vw,36px);align-items:stretch}
+    .chg-grid>figure{margin:0;display:flex;flex-direction:column}
+    .chg-grid>figure .shot{flex:1;aspect-ratio:auto;min-height:320px}
+    .chg-grid>figure .shot img{width:100%;height:100%;object-fit:cover}
+    .chg-cards{display:grid;gap:clamp(16px,2.4vw,28px)}
+    .chg-card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 26px 24px 26px;overflow:hidden}
+    .chg-card .num{position:absolute;right:18px;top:6px;font:700 clamp(64px,7vw,92px)/1 var(--head);color:var(--acc);opacity:.13;pointer-events:none}
+    .chg-card .kick{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--acc);margin-bottom:8px}
+    .chg-card h3{font-size:clamp(24px,2.4vw,30px);margin:0 0 4px}
+    .chg-card .from{margin:0 0 16px;font-size:14px;color:var(--mute)}
+    .chg-card ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+    .chg-card li{position:relative;padding-left:30px;font-size:15.5px;line-height:1.5}
+    .chg-card li::before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:var(--acc)}
+    .chg-card li::after{content:"";position:absolute;left:6px;top:7px;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+    @media(max-width:860px){.chg-grid{grid-template-columns:minmax(0,1fr)}.chg-grid>figure .shot{aspect-ratio:16/9;min-height:0}}
     </style>
-    <table class="chg">
-      <thead><tr><th>Asset</th><th>As it came</th><th>What I did</th></tr></thead>
-      <tbody>
-        <tr><td>Toon Gas Station<br>(map)</td><td>A ready-made gas station scene from the asset store.</td><td><ul><li>Corrected the surface collisions so players move and tag each other cleanly</li><li>Closed the play area with map boundaries: hills around the whole arena, built with Unity Terrain</li></ul></td></tr>
-        <tr><td>Low Poly Character Collection 3<br>(10 characters)</td><td>Low poly character models from the pack.</td><td><ul><li>Connected external animations to the models</li><li>Set up the Animator for the characters</li><li>Tuned the animation playback speeds to the movement speed set in the game, so steps match the motion</li></ul></td></tr>
-      </tbody>
-    </table>
+    <div class="chg-grid">
+      <figure><div class="shot"><img src="../assets/img/tag/arena-2.webp" alt="Gas station arena with streets and park" loading="lazy"></div><figcaption>The finished gas station arena.</figcaption></figure>
+      <div class="chg-cards">
+        <div class="chg-card"><span class="num">01</span><span class="kick">Map</span><h3>Toon Gas Station</h3><p class="from">A ready-made gas station scene from the asset store.</p>
+          <ul><li>Corrected the surface collisions so players move and tag each other cleanly</li><li>Closed the play area with map boundaries: hills around the whole arena, built with Unity Terrain</li></ul></div>
+        <div class="chg-card"><span class="num">02</span><span class="kick">Characters</span><h3>Low Poly Character Collection 3</h3><p class="from">Ten low poly character models from the pack.</p>
+          <ul><li>Connected external animations to the models</li><li>Set up the Animator for the characters</li><li>Tuned the animation playback speeds to the movement speed set in the game, so steps match the motion</li></ul></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -114,13 +131,6 @@
       </div>
     </div>
 
-    <h2 style="margin:clamp(40px,5vw,64px) 0 20px">Gallery</h2>
-    <div class="gallery" style="grid-template-columns:repeat(2,minmax(0,1fr))">
-      <figure class="shot"><img src="../assets/img/tag/menu.webp" alt="Main menu of Tag The Game" loading="lazy"></figure>
-      <figure class="shot"><img src="../assets/img/tag/lobby.webp" alt="Lobby with character selection and match settings" loading="lazy"></figure>
-      <figure class="shot"><img src="../assets/img/tag/arena-1.webp" alt="Gas station arena from above" loading="lazy"></figure>
-      <figure class="shot"><img src="../assets/img/tag/arena-2.webp" alt="Gas station arena with streets and park" loading="lazy"></figure>
-    </div>
 
 
     <div class="next" style="margin-top:48px">
