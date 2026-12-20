@@ -70,6 +70,29 @@
 
 <section class="band alt">
   <div class="wrap">
+    <h2 style="margin-bottom:8px">What I changed in the assets</h2>
+    <p class="lead">The packs were a starting point. These are the changes I made so they work as one game.</p>
+    <style>
+    .chg{width:100%;border-collapse:collapse;margin-top:24px;font-size:16px}
+    .chg th,.chg td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+    .chg th{color:var(--mute);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+    .chg td:first-child{font:600 20px/1.2 var(--head);color:var(--ink);width:24%}
+    .chg td:nth-child(2){color:var(--mute);width:28%}
+    .chg ul{margin:0;padding-left:18px}.chg li{margin-bottom:6px}
+    @media(max-width:760px){.chg thead{display:none}.chg tr,.chg td{display:block;width:auto!important}.chg td{border:0;padding:6px 0}.chg tr{border-bottom:1px solid var(--line);padding:12px 0}}
+    </style>
+    <table class="chg">
+      <thead><tr><th>Asset</th><th>As it came</th><th>What I did</th></tr></thead>
+      <tbody>
+        <tr><td>Toon Gas Station<br>(map)</td><td>A ready-made gas station scene from the asset store.</td><td><ul><li>Corrected the surface collisions so players move and tag each other cleanly</li><li>Closed the play area with map boundaries: hills around the whole arena, built with Unity Terrain</li></ul></td></tr>
+        <tr><td>Low Poly Character Collection 3<br>(10 characters)</td><td>Low poly character models from the pack.</td><td><ul><li>Connected external animations to the models</li><li>Set up the Animator for the characters</li><li>Tuned the animation playback speeds to the movement speed set in the game, so steps match the motion</li></ul></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
     <div class="two">
       <div class="box">
         <h3>What I learned</h3>

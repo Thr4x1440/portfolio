@@ -138,7 +138,43 @@
   </div>
 </section>
 
-<section class="band">
+<section class="band" id="technical">
+  <div class="wrap">
+    <h2 style="margin-bottom:8px">Technical breakdown</h2>
+    <p class="lead">Every number below is taken straight from the exported kit files: 16 modules of the level 2 dungeon. Each panel shows the textured model, its wireframe and its UV layout over the Base Color map.</p>
+    <style>
+    .tech-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,48px);margin:28px 0 8px;align-items:start}
+    .ttable{width:100%;border-collapse:collapse;font-size:15px}
+    .ttable th,.ttable td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left}
+    .ttable td:last-child,.ttable th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+    .ttable th{color:var(--mute);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+    .ttable tfoot td{font-weight:700;color:var(--acc);border-bottom:0}
+    .specs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+    .specs li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--mute);font-size:15px}
+    .specs b{display:block;color:var(--ink);font:600 22px/1.15 var(--head);margin-bottom:4px}
+    .tfig{margin:26px 0 0}.tshot{aspect-ratio:3/1}.tfig figcaption{margin-top:8px}
+    @media(max-width:860px){.tech-grid{grid-template-columns:minmax(0,1fr)}}
+    </style>
+    <div class="tech-grid">
+      <table class="ttable"><thead><tr><th>Module</th><th>Tris</th></tr></thead><tbody><tr><td>Wall – window</td><td>1,556</td></tr><tr><td>Wall – basic</td><td>1,228</td></tr><tr><td>Wall – arch door</td><td>1,004</td></tr><tr><td>Floor tile</td><td>504</td></tr><tr><td>Pillar</td><td>450</td></tr><tr><td>Crate</td><td>444</td></tr><tr><td>Door (wood)</td><td>372</td></tr><tr><td>Bridge – L railing</td><td>252</td></tr><tr><td>Bridge – H railing</td><td>252</td></tr><tr><td>Bridge – I railing</td><td>192</td></tr><tr><td>Bridge – straight</td><td>132</td></tr><tr><td>Bridge – ramp</td><td>132</td></tr><tr><td>Bridge – end</td><td>112</td></tr><tr><td>Ceiling tile</td><td>96</td></tr><tr><td>Plague water</td><td>96</td></tr><tr><td>Wooden poles</td><td>48</td></tr></tbody><tfoot><tr><td>Whole kit (16 modules)</td><td>6,870</td></tr></tfoot></table>
+      <ul class="specs">
+        <li><b>2048 × 2048 per module</b>One texture set per piece, exported from Substance Painter for the Unity URP Lit shader.</li>
+        <li><b>PBR maps: Base Color, Normal, Height, Roughness, Metallic</b>Plus an Emissive map for the glowing plague water. The style is painted and matte: stone and wood are non-metal (Metallic 0) and fully rough (Roughness 1.0), so the detail lives in Base Color and the baked Normal map.</li>
+        <li><b>Low poly, game-ready</b>The biggest wall piece is about 1.5k tris; bridges, poles and tiles stay between 48 and 250. Walls are mostly quads with a few n-gons on flat caps, triangulated by Unity on import.</li>
+        <li><b>UVs unwrapped in RizomUV</b>Islands are packed to cover about 63–69% of the texture on the stone pieces and 54% on the thin wooden railing.</li>
+        <li><b>One grid for the whole kit</b>Walls and floor tiles share the same width, so every piece snaps to the same grid in Unity.</li>
+      </ul>
+    </div>
+      <figure class="tfig"><div class="shot tshot"><img src="../assets/img/plagueborn/tech/wall_window.webp" alt="Wall – window: textured render, wireframe and UV layout" loading="lazy"></div><figcaption><b>Wall – window</b> · 1,556 tris · 2048² · 69% UV coverage</figcaption></figure>
+      <figure class="tfig"><div class="shot tshot"><img src="../assets/img/plagueborn/tech/wall_doors.webp" alt="Wall – arch door: textured render, wireframe and UV layout" loading="lazy"></div><figcaption><b>Wall – arch door</b> · 1,004 tris · 2048² · 63% UV coverage</figcaption></figure>
+      <figure class="tfig"><div class="shot tshot"><img src="../assets/img/plagueborn/tech/pillar.webp" alt="Pillar: textured render, wireframe and UV layout" loading="lazy"></div><figcaption><b>Pillar</b> · 450 tris · 2048² · 69% UV coverage</figcaption></figure>
+      <figure class="tfig"><div class="shot tshot"><img src="../assets/img/plagueborn/tech/box.webp" alt="Crate: textured render, wireframe and UV layout" loading="lazy"></div><figcaption><b>Crate</b> · 444 tris · 2048² · 69% UV coverage</figcaption></figure>
+      <figure class="tfig"><div class="shot tshot"><img src="../assets/img/plagueborn/tech/bridge_L_barrier.webp" alt="Bridge – L railing: textured render, wireframe and UV layout" loading="lazy"></div><figcaption><b>Bridge – L railing</b> · 252 tris · 2048² · 54% UV coverage</figcaption></figure>
+      <figure class="tfig"><div class="shot" style="aspect-ratio:2096/446;background:#141416"><img src="../assets/img/plagueborn/tech/pillar-pbr.webp" alt="Pillar texture maps: base color, normal, height, roughness and metallic" loading="lazy"></div><figcaption><b>Pillar texture set</b> · all maps 2048 × 2048, exported from Substance Painter</figcaption></figure>
+  </div>
+</section>
+
+<section class="band alt">
   <div class="wrap">
     <div class="two">
       <div class="box">
