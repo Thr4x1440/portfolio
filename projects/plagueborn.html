@@ -141,7 +141,7 @@
 <section class="band" id="technical">
   <div class="wrap">
     <h2 style="margin-bottom:8px">Technical breakdown</h2>
-    <p class="lead">Topology and polycount of the 16 modules of the level 2 dungeon kit, taken straight from the exported model files.</p>
+    <p class="lead">Polycount, topology, UVs and textures of the 16 modules of the level 2 dungeon kit, taken straight from the exported files.</p>
     <style>
     .tech-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,48px);margin:28px 0 8px;align-items:start}
     .ttable{width:100%;border-collapse:collapse;font-size:15px}
@@ -161,6 +161,9 @@
         <ul class="specs">
         <li><b>Low poly, game-ready</b>The biggest wall piece is about 1.5k tris; bridges, poles and tiles stay between 48 and 250. Walls are mostly quads with a few n-gons on flat caps, triangulated by Unity on import.</li>
         <li><b>One grid for the whole kit</b>Walls and floor tiles share the same width, so every piece snaps to the same grid in Unity.</li>
+        <li><b>UVs: one set per module</b>Every piece has its own UV layout in 0–1 space. The islands cover about 63–69% of the texture on the stone walls, pillar and crate, and about 54% on the thin wooden railings.</li>
+        <li><b>Textures: 2048 × 2048 per module</b>One texture set per piece, exported from Substance Painter for the Unity URP Lit shader.</li>
+        <li><b>PBR maps</b>Base Color, Normal, Height, Roughness and Metallic, plus an Emissive map for the glowing plague water. The look is painted and matte: stone and wood are non-metal (Metallic 0) and fully rough (Roughness 1.0), so the surface detail lives in the Base Color and the baked Normal map.</li>
       </ul>
       </div>
       <figure class="tfig"><div class="shot" style="aspect-ratio:1/1;background:#141417"><img src="../assets/img/plagueborn/tech/kit-wireframes.webp" alt="Wireframes of all 16 modules of the dungeon kit with their triangle counts" loading="lazy"></div><figcaption>The whole kit in wireframe, rendered from the exported models.</figcaption></figure>
