@@ -34,7 +34,7 @@
     <p class="p-sub">Online multiplayer party game · Course project, Collegium Da Vinci</p>
 
     <div class="top">
-      <figure class="shot"><img src="../assets/img/tag/menu.webp" alt="Main menu of Tag The Game"></figure>
+      <figure class="shot"><img src="../assets/img/tag/arena-1.webp" alt="The gas station arena seen from above"></figure>
       <aside class="qf" aria-label="Quick facts">
         <h2>Quick facts</h2>
         <dl>
@@ -50,39 +50,48 @@
       </aside>
     </div>
 
-    <div class="blocks" style="margin-top:clamp(28px,4vw,48px)">
-      <div class="block">
-        <div class="txt">
-          <h2>About the game</h2>
-          <p class="lead">A fast, chaotic online multiplayer party game. Players meet in a lobby, pick one of ten characters and jump into an arena set at a roadside gas station.</p>
-          <p>One player holds a bomb with a burning fuse and has to tag someone to pass it on. Whoever is holding the bomb when it explodes loses. In the lobby players set the match: first to 2, 3 or 5 points, a 20, 30 or 40 second fuse, and modifiers and pickups on or off. The game has an announcer, upbeat music, character dances and results screens for the winner and the loser.</p>
-        </div>
+    <div class="about-tg">
+      <h2>About the game</h2>
+      <div class="about-cols">
+        <p class="lead">A fast, chaotic online multiplayer party game. Players meet in a lobby, pick one of ten characters and jump into an arena set at a roadside gas station.</p>
+        <p>One player holds a bomb with a burning fuse and has to tag someone to pass it on. Whoever is holding the bomb when it explodes loses. In the lobby players set the match: first to 2, 3 or 5 points, a 20, 30 or 40 second fuse, and modifiers and pickups on or off. The game has an announcer, upbeat music, character dances and results screens for the winner and the loser.</p>
+      </div>
+      <div class="pair2">
+        <figure><div class="shot"><img src="../assets/img/tag/menu.webp" alt="Main menu of Tag The Game" loading="lazy"></div><figcaption>Main menu.</figcaption></figure>
         <figure><div class="shot"><img src="../assets/img/tag/lobby.webp" alt="Lobby with character selection and match settings" loading="lazy"></div><figcaption>Lobby: character select and match settings.</figcaption></figure>
       </div>
-      <div class="block">
-        <div class="txt">
-          <h2>My contribution</h2>
-          <p>The game was built from free third-party assets. My part was putting them together into a playable game:</p>
-          <ul>
-            <li><b>Level assembly:</b> building the arena from ready-made elements and adapting an existing gas station map to the needs of our game</li>
-            <li><b>Character setup:</b> connecting animations and character controllers to the ten player characters</li>
-          </ul>
-        </div>
-        <figure><div class="shot"><img src="../assets/img/tag/arena-1.webp" alt="The gas station arena seen from above" loading="lazy"></div><figcaption>The arena I assembled from the gas station map.</figcaption></figure>
-      </div>
     </div>
+    <style>
+    .about-tg{margin-top:clamp(36px,5vw,64px);padding-top:clamp(28px,4vw,44px);border-top:1px solid var(--line)}
+    .about-tg h2{margin-bottom:14px}
+    .about-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+    .about-cols p{margin:0}
+    .pair2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:clamp(24px,3vw,36px)}
+    .pair2 figure{margin:0}.pair2 .shot{aspect-ratio:16/9}.pair2 .shot img{width:100%;height:100%;object-fit:cover}
+    @media(max-width:760px){.about-cols,.pair2{grid-template-columns:minmax(0,1fr)}}
+    </style>
   </div>
 </main>
 
 <section class="band alt">
   <div class="wrap">
-    <h2 style="margin-bottom:8px">What I changed in the assets</h2>
-    <p class="lead">The packs were a starting point. These are the changes I made so they work as one game.</p>
+    <h2 style="margin-bottom:14px">My contribution</h2>
+    <div class="about-cols">
+      <p class="lead">The game was built from free third-party assets. My part was putting them together into a playable game.</p>
+      <ul class="contrib">
+        <li><b>Level assembly:</b> building the arena from ready-made elements and adapting an existing gas station map to the needs of our game</li>
+        <li><b>Character setup:</b> connecting animations and character controllers to the ten player characters</li>
+      </ul>
+    </div>
+    <h3 class="chg-title">What I changed in the assets</h3>
+    <p class="lead" style="margin:0">The packs were a starting point. These are the changes I made so they work as one game.</p>
     <style>
     .block .txt h2{margin-bottom:14px}
     .chg-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(16px,2.4vw,28px);margin-top:clamp(24px,3vw,36px)}
-    .chg-grid>figure{margin:0}
-    .chg-grid>figure .shot{aspect-ratio:16/9}
+    .chg-title{font-size:clamp(26px,3vw,34px);margin:clamp(40px,5vw,60px) 0 8px;padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line)}
+    .contrib{margin:0;padding-left:18px;color:var(--mute)}.contrib li{margin-bottom:8px}.contrib b{color:var(--ink)}
+    .unity3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,20px)}.unity3 figure{margin:0}.unity3 .shot{aspect-ratio:2/1}.unity3 .shot img{width:100%;height:100%;object-fit:cover}
+    @media(max-width:860px){.unity3{grid-template-columns:minmax(0,1fr)}}
     .chg-grid>figure .shot img{width:100%;height:100%;object-fit:cover}
     .chg-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);align-items:stretch}
     .chg-card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 26px 24px 26px;overflow:hidden}
@@ -97,7 +106,11 @@
     @media(max-width:760px){.chg-cards{grid-template-columns:minmax(0,1fr)}}
     </style>
     <div class="chg-grid">
-      <figure><div class="shot"><img src="../assets/img/tag/arena-2.webp" alt="Gas station arena with streets and park" loading="lazy"></div></figure>
+      <div class="unity3">
+        <figure><div class="shot"><img src="../assets/img/tag/unity-scene.webp" alt="Unity scene view of the arena surrounded by Terrain hills" loading="lazy"></div><figcaption>The arena in Unity, closed off by Terrain hills.</figcaption></figure>
+        <figure><div class="shot"><img src="../assets/img/tag/unity-animator.webp" alt="Character Animator Controller with Idle, Walking, Running, Jump, Greeting, Happy Walk and two dances" loading="lazy"></div><figcaption>Character Animator Controller.</figcaption></figure>
+        <figure><div class="shot"><img src="../assets/img/tag/unity-character.webp" alt="Player character placed in the Unity scene" loading="lazy"></div><figcaption>Player character in the scene.</figcaption></figure>
+      </div>
       <div class="chg-cards">
         <div class="chg-card"><span class="num">01</span><span class="kick">Map</span><h3>Toon Gas Station</h3><p class="from">A ready-made gas station scene from the asset store.</p>
           <ul><li>Corrected the surface collisions so players move and tag each other cleanly</li><li>Closed the play area with map boundaries: hills around the whole arena, built with Unity Terrain</li></ul></div>
